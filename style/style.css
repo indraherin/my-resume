@@ -1,0 +1,11 @@
+.background-image {
+  width: 100%;
+  background-image: url(../images/Heading.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.profil-image {
+  border-radius: 50%;
+}
